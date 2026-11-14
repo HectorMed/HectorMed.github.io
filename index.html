@@ -1,169 +1,380 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HéctorMed | Full-Stack Developer</title>
-  <link rel="icon" href="assets/icons/pokeball.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/main.css">
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
-<body>
-<nav class="sticky top-0 z-50 border-b-[3px] border-black bg-[var(--container-bg)]">
-    <div class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between gap-4">
-      <a href="#top" class="flex items-center gap-3">
-        <span class="inline-flex items-center justify-center px-3 py-1.5 bg-black text-white font-extrabold text-sm sm:text-base border-[3px] border-black rounded-md shadow-[3px_3px_0_var(--container-shadow)]">HéctorMed</span>
-      </a>
-      <div class="flex items-center gap-2">
-        <a href="#sobre" class="hidden md:inline-flex px-3 py-2 font-medium text-sm rounded-md border-[3px] border-transparent hover:border-black hover:bg-[var(--container-bg)] hover:shadow-[3px_3px_0_var(--container-shadow)] transition-all duration-150">Sobre mí</a>
-        <a href="#experiencia" class="hidden md:inline-flex px-3 py-2 font-medium text-sm rounded-md border-[3px] border-transparent hover:border-black hover:bg-[var(--container-bg)] hover:shadow-[3px_3px_0_var(--container-shadow)] transition-all duration-150">Experiencia</a>
-        <a href="#habilidades" class="hidden md:inline-flex px-3 py-2 font-medium text-sm rounded-md border-[3px] border-transparent hover:border-black hover:bg-[var(--container-bg)] hover:shadow-[3px_3px_0_var(--container-shadow)] transition-all duration-150">Habilidades</a>
-        <a href="#contacto" class="inline-flex items-center gap-2 bg-black text-white border-[3px] border-black rounded-md px-4 py-2 font-semibold text-sm shadow-[4px_4px_0_var(--container-shadow)] cursor-pointer transition-all duration-150 active:translate-x-[4px] active:translate-y-[4px] active:shadow-none">Contacto</a>
-      </div>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portafolio de Héctor Medina Perez, fundador de Abastify y desarrollador Full-Stack Ruby on Rails."
+    />
+    <title>HéctorMed | Full-Stack Developer</title>
+    <link rel="icon" href="assets/icons/pokeball.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <div class="background-shapes" aria-hidden="true">
+      <span class="shape shape--circle shape--one"></span>
+      <span class="shape shape--cross shape--two">+</span>
+      <span class="shape shape--square shape--three"></span>
+      <span class="shape shape--triangle shape--four"></span>
+      <span class="shape shape--circle shape--five"></span>
+      <span class="shape shape--cross shape--six">×</span>
+      <span class="shape shape--stripe shape--seven"></span>
+      <span class="shape shape--square shape--eight"></span>
+      <span class="shape shape--circle shape--nine"></span>
     </div>
-  </nav>
 
-  <header id="top" class="max-w-6xl mx-auto px-5 pt-16 pb-14">
-    <div class="grid lg:grid-cols-[1.15fr_0.85fr] gap-8 items-center">
-      <div>
-        <span class="mono inline-block bg-[var(--container-bg)] border-[3px] border-black rounded-md px-3 py-1 text-xs font-bold shadow-[3px_3px_0_var(--container-shadow)]">&lt;/&gt; Ingeniero en Sistemas Computacionales</span>
-        <h1 class="mt-6 text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-[0.95] tracking-tight">Héctor<br>Medina Perez</h1>
-        <p class="mt-5 text-lg sm:text-xl font-medium max-w-xl" style="text-wrap:pretty;">Desarrollador <span class="bg-black text-white px-2 rounded-sm">Full-Stack</span> especializado en Ruby on Rails. Desarrollo aplicaciones web trabajando tanto en frontend como en backend.</p>
-        <div class="mt-8 flex flex-wrap gap-4">
-          <a href="#contacto" class="inline-flex items-center gap-2 bg-black text-white border-[3px] border-black rounded-md px-6 py-3 font-semibold shadow-[5px_5px_0_var(--container-shadow)] cursor-pointer transition-all duration-150 active:translate-x-[5px] active:translate-y-[5px] active:shadow-none">Contacto →</a>
-          <a href="https://github.com/HectorMed" target="_blank" class="inline-flex items-center gap-2 bg-[var(--container-bg)] border-[3px] border-black rounded-md px-6 py-3 font-semibold shadow-[5px_5px_0_var(--container-shadow)] cursor-pointer transition-all duration-150 active:translate-x-[5px] active:translate-y-[5px] active:shadow-none">Github</a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <div class="nav-inner">
+        <a href="#top" class="brand"
+          >HéctorMed<span class="brand-dot">_</span></a
+        >
+        <div class="nav-links">
+          <a href="#sobre">Sobre mí</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#habilidades">Habilidades</a>
+        </div>
+        <a href="#contacto" class="button button--dark button--small"
+          >Contacto <span>→</span></a
+        >
+      </div>
+    </nav>
+
+    <main id="top">
+      <header class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="triforce" aria-hidden="true">
+              <i class="triforce-piece triforce-piece--top"></i>
+              <i class="triforce-piece triforce-piece--left"></i>
+              <i class="triforce-piece triforce-piece--right"></i>
+            </span>
+            DISPONIBLE PARA TRABAJAR
+          </p>
+          <h1>Hola, soy<br /><span>Héctor.</span></h1>
+          <p class="hero-role">
+            Founder &amp; Sole Developer en
+            <a href="https://abastify.app/" target="_blank" rel="noreferrer"
+              >Abastify ↗</a
+            >
+            <br />
+            Full-Stack Ruby on Rails Developer.
+          </p>
+          <p class="hero-intro">
+            Ingeniero en Sistemas Computacionales. Desarrollo software con
+            curiosidad técnica, enfoque en producto y atención a los pequeños
+            detalles que sí importan.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyectos" class="button button--dark"
+              >Ver mi trabajo <span>↓</span></a
+            >
+            <a
+              href="https://github.com/HectorMed"
+              target="_blank"
+              rel="noreferrer"
+              class="button button--light"
+              >GitHub ↗</a
+            >
+            <a
+              href="https://www.linkedin.com/in/hectormed69/"
+              target="_blank"
+              rel="noreferrer"
+              class="button button--linkedin"
+              >LinkedIn ↗</a
+            >
+          </div>
+        </div>
+
+        <div class="portrait-wrap">
+          <figure class="portrait-card">
+            <img
+              src="assets/images/myownenterprise.jpg"
+              alt="Héctor Medina Perez"
+              width="1200"
+              height="1125"
+            />
+            <figcaption>FULL-STACK RUBY ON RAILS DEVELOPER</figcaption>
+          </figure>
+        </div>
+      </header>
+
+      <section class="stats container" aria-label="Resumen profesional">
+        <article>
+          <strong>3+</strong>
+          <span>años construyendo<br />con Rails</span>
+        </article>
+        <article>
+          <strong>FOUNDER</strong>
+          <span>Abastify: de idea<br />a producto real</span>
+        </article>
+        <article>
+          <strong>SIDE QUEST</strong>
+          <span>siempre explorando<br />algo nuevo</span>
+        </article>
+        <article>
+          <strong>NEW GAME +</strong>
+          <span>curiosidad para volver<br />a aprender desde cero</span>
+        </article>
+      </section>
+
+      <section id="sobre" class="section container">
+        <div class="section-heading">
+          <span class="section-number mono">01</span>
+          <h2>Sobre mí</h2>
+          <span class="heading-line"></span>
+        </div>
+        <div class="about-grid">
+          <article class="paper-card tilt-card">
+            <p class="lead">
+              Desde que descubrí la programación, me obsesiona la idea de crear
+              cosas desde cero.
+            </p>
+            <p>
+              Soy Héctor Medina y desarrollo aplicaciones web con Ruby on Rails.
+              Me gusta entender cómo funcionan las cosas internamente, resolver
+              problemas y encontrar maneras de mejorar lo que ya existe.
+            </p>
+            <p>
+              Creo en una tecnología sin barreras: el software no solo debe
+              resolver problemas, también puede abrir oportunidades y acercar
+              herramientas a quienes normalmente no tienen acceso a ellas.
+            </p>
+          </article>
+          <div class="about-notes">
+            <article class="note note--yellow">
+              <span class="mono">MOTIVACIÓN</span>
+              <strong
+                >Crear desde cero y convertir ideas en herramientas
+                reales.</strong
+              >
+            </article>
+            <article class="note note--coral">
+              <span class="mono">FILOSOFÍA</span>
+              <strong
+                >Tecnología accesible: innovar no debería depender del tamaño de
+                una empresa.</strong
+              >
+            </article>
+            <article class="note note--blue">
+              <span class="mono">INSPIRACIÓN</span>
+              <strong
+                >Pokémon, The Legend of Zelda y videojuegos que despertaron mi
+                curiosidad.</strong
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experiencia" class="section container">
+        <div class="section-heading">
+          <span class="section-number mono">02</span>
+          <h2>Experiencia</h2>
+          <span class="heading-line"></span>
+        </div>
+        <div class="timeline">
+          <article class="experience-card">
+            <div class="experience-date mono">
+              ENE 2026<br /><span>— PRESENTE</span>
+            </div>
+            <div class="experience-content">
+              <span class="role-tag">FOUNDING BUILD</span>
+              <h3>Founder &amp; Sole Developer <span>· Abastify</span></h3>
+              <p>
+                Fundé y desarrollé Abastify de punta a punta: un producto web
+                pensado para resolver necesidades reales de operación. Lideré
+                producto, arquitectura, frontend, backend y la evolución
+                continua de la plataforma.
+              </p>
+              <a
+                href="https://abastify.app/"
+                target="_blank"
+                rel="noreferrer"
+                class="text-link"
+                >Conocer Abastify ↗</a
+              >
+            </div>
+          </article>
+          <article class="experience-card">
+            <div class="experience-date mono">
+              AGO 2024<br /><span>— OCT 2026</span>
+            </div>
+            <div class="experience-content">
+              <span class="role-tag">FULL-STACK</span>
+              <h3>Ruby on Rails Developer <span>· ONAR</span></h3>
+              <p>
+                Desarrollo y mantenimiento full-stack de plataformas web
+                especializadas en gestión financiera para estudios de
+                arquitectura. Implemento funcionalidades de frontend y backend,
+                lógica de negocio y mejoras continuas.
+              </p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <div class="experience-date mono">
+              2020<br /><span>— PRESENTE</span>
+            </div>
+            <div class="experience-content">
+              <span class="role-tag">FREELANCE</span>
+              <h3>Excel &amp; VBA Developer <span>· Independiente</span></h3>
+              <p>
+                Desarrollo y mantenimiento de soluciones basadas en Excel para
+                la automatización y optimización de procesos. Implementación de
+                macros y aplicaciones mediante VBA, creación de herramientas
+                personalizadas y automatización de tareas para mejorar la
+                eficiencia operativa.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="proyectos" class="section container projects-section">
+        <div class="section-heading">
+          <span class="section-number mono">03</span>
+          <h2>Proyectos</h2>
+          <span class="heading-line"></span>
+        </div>
+        <article class="project-feature">
+          <div class="project-window">
+            <div class="window-bar">
+              <span class="mono">https://abastify.app/</span>
+            </div>
+            <div class="window-body project-preview">
+              <img
+                src="assets/images/abastify-portada-microsoft-store-logo.png"
+                alt="Portada de Abastify"
+              />
+            </div>
+          </div>
+          <div class="project-copy">
+            <p class="eyebrow">01 / PROYECTO DESTACADO</p>
+            <h3>Abastify</h3>
+            <p class="project-subtitle">El producto que decidí construir.</p>
+            <p>
+              Soy fundador y único desarrollador de Abastify. Lo construí de
+              extremo a extremo, transformando una necesidad de negocio en una
+              plataforma web real y en constante evolución.
+            </p>
+            <div class="project-tags">
+              <span>Ruby on Rails</span>
+              <span>Tailwind CSS</span>
+              <span>Kamal + AWS</span>
+              <span>PostgreSQL</span>
+              <span>JavaScript</span>
+            </div>
+            <a
+              href="https://abastify.app/"
+              target="_blank"
+              rel="noreferrer"
+              class="button button--yellow"
+              >Visitar Abastify <span>↗</span></a
+            >
+          </div>
+        </article>
+      </section>
+
+      <section id="habilidades" class="section container">
+        <div class="section-heading">
+          <span class="section-number mono">04</span>
+          <h2>Habilidades</h2>
+          <span class="heading-line"></span>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <p class="mono">BACKEND</p>
+            <div>
+              <span>Ruby</span>
+              <span>Rails</span>
+              <span>PostgreSQL</span>
+              <span>MongoDB</span>
+              <span>REST APIs</span>
+              <span>Active Record</span>
+              <span>Sidekiq</span>
+              <span>Redis</span>
+              <span>RSpec</span>
+            </div>
+          </article>
+          <article class="skill-card">
+            <p class="mono">FRONTEND</p>
+            <div>
+              <span>Hotwire</span>
+              <span>Stimulus</span>
+              <span>Turbo</span>
+              <span>Tailwind</span>
+              <span>React</span>
+            </div>
+          </article>
+          <article class="skill-card">
+            <p class="mono">DEVOPS</p>
+            <div>
+              <span>AWS</span>
+              <span>Kamal</span>
+              <span>Docker</span>
+              <span>Linux</span>
+              <span>GitHub</span>
+              <span>Git</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <section id="contacto" class="contact-section container">
+      <div class="contact-card">
+        <p class="eyebrow eyebrow--light">05 / CONTACTO</p>
+        <h2>¿Construimos<br />algo <em>bueno?</em></h2>
+        <p>Si tienes un proyecto, una idea o un reto técnico, hablemos.</p>
+        <div class="contact-actions">
+          <a class="button button--white" href="mailto:hectormed.dev@gmail.com"
+            >✉ hectormed.dev@gmail.com</a
+          >
+          <a
+            href="https://github.com/HectorMed"
+            target="_blank"
+            rel="noreferrer"
+            class="button button--coral"
+            >GitHub ↗</a
+          >
+          <a
+            href="https://www.linkedin.com/in/hectormed69/"
+            target="_blank"
+            rel="noreferrer"
+            class="button button--linkedin"
+            >LinkedIn ↗</a
+          >
         </div>
       </div>
-    </div>
-  </header>
+      <p class="footer mono">© 2026 Héctor Medina Perez</p>
+    </section>
 
-  <section class="max-w-6xl mx-auto px-5 pb-16">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-lg p-5 shadow-[5px_5px_0_var(--container-shadow)]">
-        <p class="text-4xl font-extrabold">2+</p>
-        <p class="mono text-xs mt-1 text-neutral-600">años con Rails</p>
-      </div>
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-lg p-5 shadow-[5px_5px_0_var(--container-shadow)]">
-        <p class="text-4xl font-extrabold">N+1</p>
-        <p class="mono text-xs mt-1 text-neutral-600">queries optimizadas</p>
-      </div>
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-lg p-5 shadow-[5px_5px_0_var(--container-shadow)]">
-        <p class="text-4xl font-extrabold">ideas</p>
-        <p class="mono text-xs mt-1 text-neutral-600">from the deep</p>
-      </div>
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-lg p-5 shadow-[5px_5px_0_var(--container-shadow)]">
-        <p class="text-4xl font-extrabold">151</p>
-        <p class="mono text-xs mt-1 text-neutral-600">bugs capturados y parcheados</p>
-      </div>
-    </div>
-  </section>
+    <script>
+      document
+        .querySelectorAll(".tilt-card, .experience-card, .skill-card")
+        .forEach((card) => {
+          card.addEventListener("mousemove", (event) => {
+            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+              return;
 
-  <section id="sobre" class="max-w-6xl mx-auto px-5 py-14">
-    <div class="flex items-center gap-3 mb-8">
-      <span class="mono text-sm font-bold bg-black text-white px-2 py-1 rounded">01</span>
-      <h2 class="text-3xl sm:text-4xl font-extrabold">Sobre mí</h2>
-    </div>
-    <div class="grid lg:grid-cols-[1fr_1fr] gap-6">
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-7 shadow-[6px_6px_0_var(--container-shadow)]">
-        <p class="text-md font-medium leading-relaxed" style="text-wrap:pretty;">Llevo más de 2 años desarrollando aplicaciones web con Ruby on Rails, trabajando tanto en frontend como en backend. Me gusta entender cómo funcionan las cosas internamente, resolver problemas y encontrar formas de mejorar lo que ya existe.</p>
-        <p class="mt-4 text-neutral-700 leading-relaxed" style="text-wrap:pretty;">Gran parte de mi inspiración viene de los videojuegos y de personas como John Carmack, cuya curiosidad por entender cómo funcionan las cosas y llevar la tecnología al límite me ha motivado a profundizar cada vez más en la programación.</p>
-      </div>
-      <div class="grid gap-4">
-        <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-5 shadow-[6px_6px_0_var(--container-shadow)]">
-          <p class="mono text-xs text-neutral-500">enfoque</p>
-          <p class="font-bold text-lg mt-1">Curiosidad, código legible y entregas continuas</p>
-        </div>
-        <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-5 shadow-[6px_6px_0_var(--container-shadow)]">
-          <p class="mono text-xs text-neutral-500">ubicación</p>
-          <p class="font-bold text-lg mt-1">Mérida, Yucatán · México</p>
-        </div>
-        <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-5 shadow-[6px_6px_0_var(--container-shadow)]">
-          <p class="mono text-xs text-neutral-500">fuera del código</p>
-          <p class="font-bold text-lg mt-1">Videojuegos retro, Smash Bros y lectura</p>
-        </div>
-      </div>
-    </div>
-  </section>
+            const bounds = card.getBoundingClientRect();
+            const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+            const y = (event.clientY - bounds.top) / bounds.height - 0.5;
 
-  <section id="experiencia" class="max-w-6xl mx-auto px-5 py-14">
-    <div class="flex items-center gap-3 mb-8">
-      <span class="mono text-sm font-bold bg-black text-white px-2 py-1 rounded">02</span>
-      <h2 class="text-3xl sm:text-4xl font-extrabold">Experiencia</h2>
-    </div>
-    <div class="grid gap-5">
+            card.style.transform = `translate(${-x * 3}px, ${-y * 3}px) rotate(${x * 1.2}deg)`;
+          });
 
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-6 shadow-[6px_6px_0_var(--container-shadow)] flex flex-col md:flex-row md:items-start gap-4">
-        <span class="mono text-sm font-bold shrink-0 md:w-40 text-neutral-600">2024 — presente</span>
-        <div>
-          <h3 class="text-xl font-bold">Full-Stack Ruby on Rails Developer · ONAR</h3>
-          <p class="mt-2 text-neutral-700" style="text-wrap:pretty;">Desarrollo y mantenimiento full-stack de plataformas web especializadas en la gestión financiera de estudios de arquitectura. Participo en el desarrollo de funcionalidades de frontend y backend, implementación de lógica de negocio y mejora continua de las plataformas.</p>
-        </div>
-      </div>
-
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-6 shadow-[6px_6px_0_var(--container-shadow)] flex flex-col md:flex-row md:items-start gap-4">
-        <span class="mono text-sm font-bold shrink-0 md:w-40 text-neutral-600">2020 — presente</span>
-        <div>
-          <h3 class="text-xl font-bold">Excel - VBA Developer · Freelancer</h3>
-          <p class="mt-2 text-neutral-700" style="text-wrap:pretty;">Desarrollo y mantenimiento de soluciones basadas en Excel para la automatización y optimización de procesos. Implementación de macros y aplicaciones mediante VBA, creación de herramientas personalizadas y automatización de tareas para mejorar la eficiencia operativa.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="habilidades" class="max-w-6xl mx-auto px-5 py-14">
-    <div class="flex items-center gap-3 mb-8">
-      <span class="mono text-sm font-bold bg-black text-white px-2 py-1 rounded">03</span>
-      <h2 class="text-3xl sm:text-4xl font-extrabold">Habilidades</h2>
-    </div>
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-6 shadow-[6px_6px_0_var(--container-shadow)]">
-        <p class="mono text-xs text-neutral-500 mb-3">backend</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">Ruby</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">Rails</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">PostgreSQL</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">Sidekiq</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">Redis</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">RSpec</span>
-        </div>
-      </div>
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-6 shadow-[6px_6px_0_var(--container-shadow)]">
-        <p class="mono text-xs text-neutral-500 mb-3">frontend</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">Hotwire</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">Stimulus</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">Turbo</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">Tailwind</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">React</span>
-        </div>
-      </div>
-      <div class="bg-[var(--container-bg)] border-[3px] border-black rounded-xl p-6 shadow-[6px_6px_0_var(--container-shadow)]">
-        <p class="mono text-xs text-neutral-500 mb-3">devops</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">AWS</span>
-          <span class="border-[2px] border-black rounded-md px-3 py-1.5 text-sm font-semibold">GitHub</span>
-        </div>  
-      </div>
-    </div>
-  </section>
-
-  <section id="contacto" class="max-w-6xl mx-auto px-5 py-14 pb-24">
-    <div class="bg-black text-white border-[3px] border-black rounded-2xl p-8 sm:p-12 shadow-[8px_8px_0_var(--container-shadow)]">
-      <div class="flex items-center gap-3 mb-4">
-        <span class="mono text-sm font-bold bg-white text-black px-2 py-1 rounded">04</span>
-        <span class="mono text-sm text-neutral-300">contacto</span>
-      </div>
-      <h2 class="text-3xl sm:text-5xl font-extrabold leading-tight" style="text-wrap:pretty;">¿Tienes un proyecto en mente?<br>Hablemos.</h2>
-      <p class="mt-4 text-neutral-300 text-lg max-w-xl" style="text-wrap:pretty;">Escríbeme y cuéntame qué quieres construir.</p>
-      <div class="mt-8 flex flex-wrap gap-4">
-        <a href="mailto:hectormed.dev@gmail.com" class="inline-flex items-center gap-2 bg-white text-black border-[3px] border-white rounded-md px-6 py-3 font-semibold shadow-[5px_5px_0_var(--container-shadow)] cursor-pointer transition-all duration-150 active:translate-x-[5px] active:translate-y-[5px] active:shadow-none">✉ hectormed.dev@gmail.com</a>
-        <a href="https://github.com/HectorMed" target="_blank" class="inline-flex items-center gap-2 bg-black text-white border-[3px] border-white rounded-md px-6 py-3 font-semibold shadow-[5px_5px_0_var(--container-shadow)] cursor-pointer transition-all duration-150 active:translate-x-[5px] active:translate-y-[5px] active:shadow-none">GitHub</a>
-      </div>
-    </div>
-    <p class="mono text-center text-xs text-neutral-500 mt-10">© 2026 Héctor Medina Perez</p>
-  </section>
-</body>
+          card.addEventListener("mouseleave", () => {
+            card.style.transform = "";
+          });
+        });
+    </script>
+  </body>
 </html>
